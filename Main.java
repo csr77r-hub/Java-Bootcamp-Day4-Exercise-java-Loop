@@ -9,17 +9,15 @@ void main() {
 
     System.out.println("1-..............................................");
     for (int number = 1; number <= 100; number++) {
-        if (number % 3 == 0) {
+        if (number % 3 == 0 && number % 5 == 0) {
+            System.out.println("FizzBuzz");
+            System.out.println("...........");
+        } else if (number % 3 == 0) {
             System.out.println("Fizz");
             System.out.println("...........");
         } else if (number % 5 == 0) {
             System.out.println("Buzz");
             System.out.println("...........");
-
-        } else if (number % 3 == 0 && number % 5 == 0) {
-            System.out.println("FizzBuzz");
-            System.out.println("...........");
-
         }else{
             System.out.println(number);
             System.out.println("...........");
@@ -80,7 +78,7 @@ void main() {
     System.out.print("Enter how many numbers: ");
     int number3 = input.nextInt();
     int even = 0, odd = 0, count3 = 1;
-    do {
+    for (int nuM=number3;count3 <= number3;count3++){
         System.out.print("Enter number: ");
         int number4 = input.nextInt();
         if (number4 % 2 == 0) {
@@ -88,9 +86,8 @@ void main() {
         } else{
             odd += number4;
         }
-        count3++;
-    } while (count3 <= number3);
-    System.out.println("Sum even= " + even+","+"Sum odd= " + odd);
+    }
+    System.out.println("Sum even= " + even+" , "+" Sum odd= " + odd);
     System.out.println("..............................................\n");
 
 //6.Write a program that prompts the user to input a positive integer. It
